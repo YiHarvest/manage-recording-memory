@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人录音记忆"
+  short_description: "转写、结构化沉淀、检索与复盘个人录音记忆及行动事项"
+  default_prompt: "使用 $manage-recording-memory 把这个音频转成文字并沉淀到个人录音库。"
